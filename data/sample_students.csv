@@ -1,0 +1,101 @@
+student_id,name,rfid_id,department,class
+STU0001,Sangita Sharma,BG8WHUZQ2X,Electronics,EC-A
+STU0002,Sangita Verma,TCNNWQ2WXS,Computer Science,CS-B
+STU0003,Sangita Patel,BYJSPC4VKJ,Civil,CE-A
+STU0004,Sangita Singh,YTDXVETO4B,Computer Science,CS-B
+STU0005,Sangita Kumar,0HUOK68LOO,Electronics,EC-A
+STU0006,Sangita Reddy,TYWL34D94R,Mechanical,ME-A
+STU0007,Sangita Nair,HTKUBN5XZ2,Computer Science,CS-A
+STU0008,Sangita Menon,QUG70UDXV1,Electronics,EC-A
+STU0009,Sangita Gupta,0KVC0G4S3L,Computer Science,CS-A
+STU0010,Sangita Mishra,RS9WU99K3D,Computer Science,CS-A
+STU0011,Sangita Rao,TV4EEM02TV,Information Technology,IT-A
+STU0012,Sangita Joshi,818H3VZK13,Computer Science,CS-A
+STU0013,Sangita Iyer,IJWQZBAKCL,Computer Science,CS-A
+STU0014,Sangita Pillai,O2T12TI92V,Computer Science,CS-B
+STU0015,Sangita Chaudhari,DJYX40KZLO,Computer Science,CS-A
+STU0016,Sangita Das,0ZW2NALZVU,Civil,CE-A
+STU0017,Sangita Mehta,EKCC32166Y,Electronics,EC-A
+STU0018,Sangita Shah,XKTAVXZD4R,Mechanical,ME-A
+STU0019,Sangita Banerjee,3AAJECPJVW,Computer Science,CS-A
+STU0020,Sangita Chatterjee,GTMNGERTO4,Civil,CE-A
+STU0021,Sangita Sinha,S9N6BK3EDU,Information Technology,IT-A
+STU0022,Sangita Pandey,NY55EBV68M,Computer Science,CS-A
+STU0023,Sangita Tiwari,0YRJI3JVB6,Information Technology,IT-A
+STU0024,Sangita Prasad,EARIZQGUIG,Mechanical,ME-A
+STU0025,Sangita Dubey,LKLZAPZFRP,Civil,CE-A
+STU0026,Sangita Yadav,V647J2P2QG,Computer Science,CS-B
+STU0027,Sangita Malhotra,LX7C8K7D8H,Mechanical,ME-A
+STU0028,Ankita Sharma,KVIZTAGMXN,Information Technology,IT-B
+STU0029,Ankita Verma,OUGNC43EX7,Mechanical,ME-A
+STU0030,Ankita Patel,UMX38VFIEO,Civil,CE-A
+STU0031,Ankita Singh,BRHGNE9I46,Computer Science,CS-A
+STU0032,Ankita Kumar,C9ZLFHE5KF,Computer Science,CS-B
+STU0033,Ankita Reddy,VFFBSB3SYZ,Mechanical,ME-A
+STU0034,Ankita Nair,JVQDPJWO41,Computer Science,CS-B
+STU0035,Ankita Menon,WD66JIXSZT,Mechanical,ME-A
+STU0036,Ankita Gupta,08X1A5RZBS,Mechanical,ME-A
+STU0037,Ankita Mishra,TWI0QPN6LE,Mechanical,ME-A
+STU0038,Ankita Rao,6XR7ATLWXS,Information Technology,IT-B
+STU0039,Ankita Joshi,30GOMESD86,Information Technology,IT-B
+STU0040,Ankita Iyer,DWUG7AND3J,Computer Science,CS-B
+STU0041,Ankita Pillai,CIUGMDYP6O,Information Technology,IT-B
+STU0042,Ankita Chaudhari,P5GEVG34YO,Mechanical,ME-A
+STU0043,Ankita Das,K8RFABNWBR,Electronics,EC-A
+STU0044,Ankita Mehta,LRORALG1W2,Computer Science,CS-B
+STU0045,Ankita Shah,2FZO95LFAO,Information Technology,IT-A
+STU0046,Ankita Banerjee,Y1848S4L48,Mechanical,ME-A
+STU0047,Ankita Chatterjee,V8KVN22YW1,Mechanical,ME-A
+STU0048,Ankita Sinha,6N59YKQ17F,Civil,CE-A
+STU0049,Ankita Pandey,KYL9WXYR1S,Information Technology,IT-A
+STU0050,Ankita Tiwari,ELV3RXIGZ5,Electronics,EC-A
+STU0051,Ankita Prasad,R8F9M9NT0Q,Information Technology,IT-A
+STU0052,Ankita Dubey,AI16EWWNJ7,Computer Science,CS-B
+STU0053,Ankita Yadav,BL74DME32E,Computer Science,CS-A
+STU0054,Ankita Malhotra,2G90ZCQE8Y,Computer Science,CS-B
+STU0055,Amrita Sharma,DZJDQXN3SW,Information Technology,IT-A
+STU0056,Amrita Verma,A4C7404PX5,Information Technology,IT-B
+STU0057,Amrita Patel,6NJA77N8OY,Information Technology,IT-A
+STU0058,Amrita Singh,2RCH0MOHU0,Mechanical,ME-A
+STU0059,Amrita Kumar,B9OJ4E4DYC,Electronics,EC-A
+STU0060,Amrita Reddy,GJJC8O2I03,Information Technology,IT-A
+STU0061,Amrita Nair,X8DW87GFLH,Computer Science,CS-A
+STU0062,Amrita Menon,QUEI4ETE6U,Mechanical,ME-A
+STU0063,Amrita Gupta,L5XRH5H2VK,Civil,CE-A
+STU0064,Amrita Mishra,I6IK95Q6XO,Electronics,EC-A
+STU0065,Amrita Rao,SI2AY9NCCP,Electronics,EC-A
+STU0066,Amrita Joshi,V8LUL144N0,Electronics,EC-A
+STU0067,Amrita Iyer,7S39QGEU34,Civil,CE-A
+STU0068,Amrita Pillai,Q8CSGXUYVU,Information Technology,IT-A
+STU0069,Amrita Chaudhari,49KSB6GLKH,Information Technology,IT-A
+STU0070,Amrita Das,BACGGPAOK7,Computer Science,CS-A
+STU0071,Amrita Mehta,A9NNZ90SB1,Civil,CE-A
+STU0072,Amrita Shah,2ZL1TXQIXG,Computer Science,CS-B
+STU0073,Amrita Banerjee,VYM2ZCLAU9,Mechanical,ME-A
+STU0074,Amrita Chatterjee,10FNU5PHEB,Information Technology,IT-A
+STU0075,Amrita Sinha,J3UN69YHV7,Information Technology,IT-B
+STU0076,Amrita Pandey,Q588QE0ZEH,Information Technology,IT-A
+STU0077,Amrita Tiwari,6YN6Q7O0WJ,Information Technology,IT-A
+STU0078,Amrita Prasad,NALU56MATZ,Electronics,EC-A
+STU0079,Amrita Dubey,KKVHFPHHSW,Electronics,EC-A
+STU0080,Amrita Yadav,GGWYRYVZ1U,Electronics,EC-A
+STU0081,Amrita Malhotra,D6M72SPYPX,Civil,CE-A
+STU0082,Sumit Sharma,PKW0WDP3TC,Electronics,EC-A
+STU0083,Sumit Verma,VL4DEDOQ33,Civil,CE-A
+STU0084,Sumit Patel,C2790HWRBE,Computer Science,CS-A
+STU0085,Sumit Singh,4NYQRZFLYO,Electronics,EC-A
+STU0086,Sumit Kumar,3NKRXH6BLR,Mechanical,ME-A
+STU0087,Sumit Reddy,IL00P8X5CE,Civil,CE-A
+STU0088,Sumit Nair,C0V0R4X011,Civil,CE-A
+STU0089,Sumit Menon,9J8K6BHGC5,Computer Science,CS-A
+STU0090,Sumit Gupta,CCH5ZUYT2S,Civil,CE-A
+STU0091,Sumit Mishra,HLGAJ6PNQ6,Mechanical,ME-A
+STU0092,Sumit Rao,ETAMUOWABM,Information Technology,IT-B
+STU0093,Sumit Joshi,GEFWF6BIVP,Computer Science,CS-B
+STU0094,Sumit Iyer,FJ561KN3IR,Information Technology,IT-A
+STU0095,Sumit Pillai,XA5HKUT667,Civil,CE-A
+STU0096,Sumit Chaudhari,GBR26XRP4C,Computer Science,CS-B
+STU0097,Sumit Das,PMFVKZMLGH,Computer Science,CS-A
+STU0098,Sumit Mehta,LOA7DUF980,Computer Science,CS-A
+STU0099,Sumit Shah,2OXVNILE9K,Mechanical,ME-A
+STU0100,Sumit Banerjee,NYEPEFEQST,Information Technology,IT-A

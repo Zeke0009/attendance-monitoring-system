@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Database (auto-generated)
+data/attendance.db
+
+# Generated outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac system files
+.DS_Store
+.DS_Store?
+
+# VS Code settings
+.vscode/
+
+# Sample generated CSVs (optional)
+data/sample_attendance.csv
+data/sample_weather.csv
